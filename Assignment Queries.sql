@@ -1,0 +1,18 @@
+use assignment;
+select * from Passenger where Passenger_Name like "S%";
+select Distance from Passenger where Distance > 500;
+select Compartment,count(Compartment) from Passenger group by Compartment;
+select count(*) from Passenger where Boarding_Station= "Mumbai";
+select Gender,count(Gender) from Passenger where Distance >= 600 group by Gender;
+select Passenger_Name,Boarding_Station,Destination_Station from Passenger where Category="Tatkal";
+select Passenger_Name from Passenger where Boarding_Station in ("Bangalore","Chennai","Nagpur");
+select Boarding_Station from Passenger order by Boarding_Station ASC;
+select min(Price) from Price where Compartment ="AC";
+select max(Price) from Price where Compartment ="Non-Ac";
+select count(*) from Passenger where Category="Tatkal";
+select Boarding_Station from Passenger where Category="General"; 
+select Compartment,max(Price) from Price group by Compartment;
+select char_length(Passenger_Name) from Passenger where Boarding_Station ="Hyderabad"; 
+select Gender,count(*) from Passenger group by Gender; 
+select concat(Passenger_Name,'-',Gender,'-',Boarding_Station) from Passenger;
+select count(Distinct Boarding_Station) from Passenger;
